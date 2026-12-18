@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="354" viewBox="0 0 900 354">
+<rect width="900" height="100%" fill="#070b14"/>
+<text x="36" y="44" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f1f5f9">ARA 2054 — Smart City Scenarios Atlas</text>
+<text x="36" y="70" font-family="sans-serif" font-size="15" fill="#94a3b8">City balance (0-100) · demo 2026-12-18</text>
+<text x="36" y="116" font-family="sans-serif" font-size="16" fill="#e2e8f0">Air quality network</text>
+<rect x="300" y="96" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="96" width="381.8" height="24" rx="12" fill="#facc15"/>
+<text x="776" y="116" font-family="sans-serif" font-size="17" font-weight="bold" fill="#facc15">83.0</text>
+<text x="36" y="160" font-family="sans-serif" font-size="16" fill="#e2e8f0">Adaptive lighting</text>
+<rect x="300" y="140" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="140" width="358.8" height="24" rx="12" fill="#facc15"/>
+<text x="776" y="160" font-family="sans-serif" font-size="17" font-weight="bold" fill="#facc15">78.0</text>
+<text x="36" y="204" font-family="sans-serif" font-size="16" fill="#e2e8f0">Traffic flow sensors</text>
+<rect x="300" y="184" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="184" width="355.1" height="24" rx="12" fill="#facc15"/>
+<text x="776" y="204" font-family="sans-serif" font-size="17" font-weight="bold" fill="#facc15">77.2</text>
+<text x="36" y="248" font-family="sans-serif" font-size="16" fill="#e2e8f0">Transit tracking</text>
+<rect x="300" y="228" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="228" width="349.6" height="24" rx="12" fill="#facc15"/>
+<text x="776" y="248" font-family="sans-serif" font-size="17" font-weight="bold" fill="#facc15">76.0</text>
+<text x="36" y="292" font-family="sans-serif" font-size="16" fill="#e2e8f0">Smart waste bins</text>
+<rect x="300" y="272" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="272" width="333.5" height="24" rx="12" fill="#facc15"/>
+<text x="776" y="292" font-family="sans-serif" font-size="17" font-weight="bold" fill="#facc15">72.5</text>
+<text x="36" y="336" font-family="sans-serif" font-size="16" fill="#e2e8f0">Public cameras</text>
+<rect x="300" y="316" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="316" width="192.7" height="24" rx="12" fill="#facc15"/>
+<text x="776" y="336" font-family="sans-serif" font-size="17" font-weight="bold" fill="#facc15">41.9</text>
+</svg>
