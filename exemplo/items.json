@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "Traffic flow sensors",
+      "benefit": 82,
+      "surveillance_risk": 25,
+      "coverage_pct": 70
+    },
+    {
+      "name": "Air quality network",
+      "benefit": 90,
+      "surveillance_risk": 10,
+      "coverage_pct": 55
+    },
+    {
+      "name": "Adaptive lighting",
+      "benefit": 74,
+      "surveillance_risk": 18,
+      "coverage_pct": 80
+    },
+    {
+      "name": "Smart waste bins",
+      "benefit": 66,
+      "surveillance_risk": 12,
+      "coverage_pct": 60
+    },
+    {
+      "name": "Transit tracking",
+      "benefit": 85,
+      "surveillance_risk": 35,
+      "coverage_pct": 75
+    },
+    {
+      "name": "Public cameras",
+      "benefit": 58,
+      "surveillance_risk": 92,
+      "coverage_pct": 65
+    }
+  ]
+}
